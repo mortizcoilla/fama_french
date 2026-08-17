@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(8,22,48,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Fondo con grilla sutil -->
+  <rect width="1200" height="630" fill="#EBEBED"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <!-- Banda superior teal-deep -->
+  <rect x="0" y="0" width="1200" height="8" fill="#125358"/>
+
+  <!-- Kicker -->
+  <text x="80" y="100" font-family="JetBrains Mono, monospace" font-size="20"
+        font-weight="600" fill="#3B878C" letter-spacing="3">
+    WORKING PAPER · FAMA-FRENCH APLICADO
+  </text>
+
+  <!-- Título principal -->
+  <text x="80" y="195" font-family="Lora, Georgia, serif" font-size="76"
+        font-weight="700" fill="#081630">
+    Fama-French en ETF
+  </text>
+  <text x="80" y="280" font-family="Lora, Georgia, serif" font-size="76"
+        font-weight="700" fill="#081630">
+    con foco Chile
+  </text>
+
+  <!-- Subtítulo -->
+  <text x="80" y="340" font-family="Inter, sans-serif" font-size="26"
+        font-weight="500" fill="#125358">
+    CAPM, FF3F, Carhart 4F y FF5F · 19 ETF · 198 meses
+  </text>
+
+  <!-- Cards de hallazgos -->
+  <!-- H1 -->
+  <g transform="translate(80, 420)">
+    <rect width="320" height="120" rx="14" fill="#FFFDFC" stroke="#C2C3C5" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="120" fill="#3B878C" rx="2"/>
+    <text x="20" y="32" font-family="JetBrains Mono, monospace" font-size="13"
+          font-weight="600" fill="#3B878C" letter-spacing="2">H1 · Mkt-RF</text>
+    <text x="20" y="68" font-family="Lora, serif" font-size="22" font-weight="700" fill="#081630">
+      β BCS = 0,23 vs NYSE/LSE = 1,00
+    </text>
+    <text x="20" y="98" font-family="Inter, sans-serif" font-size="15" fill="#125358">
+      Diferencial jurisdiccional confirmado
+    </text>
+  </g>
+
+  <!-- H2 -->
+  <g transform="translate(440, 420)">
+    <rect width="320" height="120" rx="14" fill="#FFFDFC" stroke="#C2C3C5" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="120" fill="#A04545" rx="2"/>
+    <text x="20" y="32" font-family="JetBrains Mono, monospace" font-size="13"
+          font-weight="600" fill="#A04545" letter-spacing="2">H2 · SMART BETA</text>
+    <text x="20" y="68" font-family="Lora, serif" font-size="22" font-weight="700" fill="#081630">
+      α BCS +4,11% vs −1,68%
+    </text>
+    <text x="20" y="98" font-family="Inter, sans-serif" font-size="15" fill="#125358">
+      Mirage NO se materializa en BCS
+    </text>
+  </g>
+
+  <!-- H3 -->
+  <g transform="translate(800, 420)">
+    <rect width="320" height="120" rx="14" fill="#FFFDFC" stroke="#C2C3C5" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="120" fill="#125358" rx="2"/>
+    <text x="20" y="32" font-family="JetBrains Mono, monospace" font-size="13"
+          font-weight="600" fill="#125358" letter-spacing="2">H3 · MOMENTUM</text>
+    <text x="20" y="68" font-family="Lora, serif" font-size="22" font-weight="700" fill="#081630">
+      mean t = −0,94 (p = 0,114)
+    </text>
+    <text x="20" y="98" font-family="Inter, sans-serif" font-size="15" fill="#125358">
+      Momentum no significativo en LATAM
+    </text>
+  </g>
+
+  <!-- Autor en la esquina inferior derecha -->
+  <text x="1120" y="585" text-anchor="end" font-family="Lora, Georgia, serif"
+        font-size="22" font-weight="600" fill="#081630">Miguel Ortiz C.</text>
+  <text x="1120" y="608" text-anchor="end" font-family="JetBrains Mono, monospace"
+        font-size="12" fill="#125358" letter-spacing="1">AGOSTO 2026 · mortizcoilla.vercel.app</text>
+</svg>

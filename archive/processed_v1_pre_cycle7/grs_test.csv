@@ -1,0 +1,5 @@
+model,T,N,K,GRS_F,GRS_p,reject_5pct
+CAPM,50,19,1,3.2903,0.0018,True
+FF3F,50,19,3,2.6965,0.0085,True
+Carhart4F,50,19,4,3.031,0.0042,True
+FF5F,50,19,5,2.4538,0.0172,True

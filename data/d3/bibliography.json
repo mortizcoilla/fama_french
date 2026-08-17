@@ -1,0 +1,83 @@
+{
+  "name": "Bibliografía · Fama-French en ETF con foco Chile",
+  "children": [
+    {
+      "name": "A · Asset pricing fundacional",
+      "tagline": "CAPM, APT, FF3F, FF5F, Carhart, q-factor, GMM, HAC, GRS",
+      "children": [
+        { "id": "FF-015", "cite": "Markowitz (1952)",          "title": "Portfolio Selection",                          "year": 1952, "venue": "J. Finance 7(1)",      "weight": 1 },
+        { "id": "FF-001", "cite": "Sharpe (1964)",             "title": "Capital Asset Prices",                         "year": 1964, "venue": "J. Finance 19(3)",      "weight": 1 },
+        { "id": "FF-002", "cite": "Lintner (1965)",            "title": "Valuation of Risk Assets",                     "year": 1965, "venue": "REStat 47(1)",          "weight": 1 },
+        { "id": "FF-003", "cite": "Mossin (1966)",             "title": "Equilibrium in a Capital Asset Market",        "year": 1966, "venue": "Econometrica 34(4)",    "weight": 1 },
+        { "id": "FF-004", "cite": "Ross (1976)",               "title": "The Arbitrage Theory of Capital Asset Pricing","year": 1976, "venue": "JET 13(3)",             "weight": 1 },
+        { "id": "FF-016", "cite": "Black, Jensen, Scholes (1972)", "title": "The CAPM: Some Empirical Tests",            "year": 1972, "venue": "Praeger, pp. 79-121",   "weight": 1 },
+        { "id": "FF-017", "cite": "Fama, MacBeth (1973)",      "title": "Risk, Return, and Equilibrium",                "year": 1973, "venue": "JPE 81(3)",             "weight": 1 },
+        { "id": "FF-018", "cite": "Hansen (1982)",             "title": "Large Sample Properties of GMM",               "year": 1982, "venue": "Econometrica 50(4)",    "weight": 1 },
+        { "id": "FF-008", "cite": "Newey, West (1987)",        "title": "A Simple HAC Covariance Matrix",               "year": 1987, "venue": "Econometrica 55(3)",    "weight": 1 },
+        { "id": "FF-009", "cite": "Gibbons, Ross, Shanken (1989)", "title": "A Test of the Efficiency of a Given Portfolio","year": 1989, "venue": "Econometrica 57(5)",   "weight": 1 },
+        { "id": "FF-005", "cite": "Fama, French (1993)",       "title": "Common Risk Factors in the Returns",           "year": 1993, "venue": "JFE 33(1)",             "weight": 1 },
+        { "id": "FF-006", "cite": "Carhart (1997)",            "title": "On Persistence in Mutual Fund Performance",   "year": 1997, "venue": "J. Finance 52(1)",      "weight": 1 },
+        { "id": "FF-007", "cite": "Fama, French (2015)",       "title": "A Five-Factor Asset Pricing Model",           "year": 2015, "venue": "JFE 116(1)",            "weight": 1 },
+        { "id": "FF-014", "cite": "Hou, Xue, Zhang (2015)",    "title": "Digesting Anomalies: An Investment Approach",  "year": 2015, "venue": "RFS 28(3)",             "weight": 1 },
+        { "id": "FF-012", "cite": "Roll (1977)",               "title": "A Critique of the Asset Pricing Theory's Tests","year": 1977, "venue": "JFE 4(2)",             "weight": 1 }
+      ]
+    },
+    {
+      "name": "B · Smart beta y anomalías",
+      "tagline": "Value, momentum, factor zoo, smart beta mirage",
+      "children": [
+        { "id": "FF-013", "cite": "Jegadeesh, Titman (1993)",  "title": "Returns to Buying Winners and Selling Losers", "year": 1993, "venue": "J. Finance 48(1)",    "weight": 1 },
+        { "id": "FF-010", "cite": "Huang, Song, Xiang (2024)", "title": "The Smart Beta Mirage",                       "year": 2024, "venue": "JFQA 59(6)",           "weight": 1 },
+        { "id": "FF-037", "cite": "Asness, Moskowitz, Pedersen (2013)", "title": "Value and Momentum Everywhere",        "year": 2013, "venue": "J. Finance 68(3)",    "weight": 1 },
+        { "id": "FF-036", "cite": "Arnott, Hsu, Moore (2005)", "title": "Fundamental Indexation",                      "year": 2005, "venue": "FAJ 61(2)",            "weight": 1 },
+        { "id": "FF-035", "cite": "Cao, Hsu, Xiao, Zhan (2025)", "title": "Smart Beta, Smarter Flows",                  "year": 2025, "venue": "J. Empirical Finance 81","weight": 1 },
+        { "id": "FF-032", "cite": "Asness, Frazzini, Israel, Moskowitz (2015)", "title": "Trading Costs of Anomalies",      "year": 2015, "venue": "Chicago Booth WP",     "weight": 1 },
+        { "id": "FF-041", "cite": "Frazzini, Israel, Moskowitz (2012)", "title": "Trading Costs of Asset Pricing Anomalies","year": 2012, "venue": "Chicago Booth WP",  "weight": 1 },
+        { "id": "FF-038", "cite": "Harvey, Liu, Zhu (2016)",   "title": "...and the Cross-Section of Expected Returns","year": 2016, "venue": "RFS 29(1)",            "weight": 1 },
+        { "id": "FF-039", "cite": "McLean, Pontiff (2016)",    "title": "Does Academic Research Destroy Predictability?","year": 2016, "venue": "J. Finance 71(1)",    "weight": 1 },
+        { "id": "FF-040", "cite": "Novy-Marx, Velikov (2016)", "title": "A Taxonomy of Anomalies and Their Trading Costs","year": 2016, "venue": "RFS 29(1)",         "weight": 1 }
+      ]
+    },
+    {
+      "name": "C · Mercados emergentes",
+      "tagline": "Integración EM, segmentación, factores locales",
+      "children": [
+        { "id": "FF-027", "cite": "Bekaert, Harvey (1995)",    "title": "Time-Varying World Market Integration",         "year": 1995, "venue": "J. Finance 50(2)",  "weight": 1 },
+        { "id": "FF-029", "cite": "Erb, Harvey, Viskanta (1996)", "title": "Political Risk, Economic Risk, Financial Risk","year": 1996, "venue": "FAJ 52(6)",         "weight": 1 },
+        { "id": "FF-034", "cite": "De Santis, Imrohoroglu (1997)", "title": "Stock Returns and Volatility in EM",          "year": 1997, "venue": "JIMF 16(4)",         "weight": 1 },
+        { "id": "FF-028", "cite": "Bekaert, Harvey, Lundblad (2007)", "title": "Liquidity and Expected Returns: EM",      "year": 2007, "venue": "RFS 20(6)",          "weight": 1 },
+        { "id": "FF-030", "cite": "Cakici, Fabozzi, Tan (2013)", "title": "Size, Value, Momentum in EM Stock Returns",  "year": 2013, "venue": "EMR 16",             "weight": 1 },
+        { "id": "FF-033", "cite": "Cakici, Tang, Yan (2016)",  "title": "Do Size, Value, Momentum Drive EM Returns?",  "year": 2016, "venue": "JIMF 69",            "weight": 1 },
+        { "id": "FF-031", "cite": "Fama, French (2017)",       "title": "International Tests of FF5F",                 "year": 2017, "venue": "JFE 123(3)",         "weight": 1 },
+        { "id": "FF-045", "cite": "Agosin, Huaita (2012)",     "title": "Overreaction in Capital Flows to EM",          "year": 2012, "venue": "JIMF 31(5)",         "weight": 1 }
+      ]
+    },
+    {
+      "name": "D · ETF y arbitraje",
+      "tagline": "Estructura, creación/redención, AP, comovement",
+      "children": [
+        { "id": "FF-026", "cite": "Engle, Ferstenberg (2007)", "title": "Measuring Arbitrage in the Cross-Section of ETFs","year": 2007, "venue": "Working paper",  "weight": 1 },
+        { "id": "FF-025", "cite": "Madhavan (2014)",           "title": "Exchange-Traded Funds: An Overview",           "year": 2014, "venue": "ARFE 6",             "weight": 1 },
+        { "id": "FF-021", "cite": "Israeli, Lee, Sridharan (2017)", "title": "Is There a Dark Side to ETFs?",            "year": 2017, "venue": "RAS 22(3)",          "weight": 1 },
+        { "id": "FF-022", "cite": "Glosten, Nallareddy, Zou (2021)", "title": "ETF Activity and Informational Efficiency","year": 2021, "venue": "MS 67(1)",          "weight": 1 },
+        { "id": "FF-019", "cite": "Ben-David, Franzoni, Moussawi (2018)", "title": "Do ETFs Increase Volatility?",        "year": 2018, "venue": "JF 73(6)",           "weight": 1 },
+        { "id": "FF-020", "cite": "Brown, Davies, Ringgenberg (2021)", "title": "ETF Arbitrage, Non-Fundamental Demand", "year": 2021, "venue": "RoF 25(4)",          "weight": 1 },
+        { "id": "FF-023", "cite": "Box, Davis, Evans, Lynch (2021)", "title": "Intraday Arbitrage between ETFs",        "year": 2021, "venue": "JFE 141(3)",         "weight": 1 },
+        { "id": "FF-024", "cite": "Petajisto (2017)",          "title": "Inefficiencies in the Pricing of ETFs",        "year": 2017, "venue": "FAJ 73(1)",          "weight": 1 }
+      ]
+    },
+    {
+      "name": "E · Chile, BCS y datos",
+      "tagline": "MILA, BCS, AFP, prima de riesgo país",
+      "children": [
+        { "id": "FF-011", "cite": "Kenneth French Data Library", "title": "Fama/French EM 5F, Momentum, datasets",      "year": 2026, "venue": "mba.tuck.dartmouth.edu","weight": 1 },
+        { "id": "FF-042", "cite": "Cademartori, Rosso (2017)",  "title": "EM Integration in LATAM (MILA)",              "year": 2017, "venue": "SSRN WP",            "weight": 1 },
+        { "id": "FF-043", "cite": "Aldunate, Da, Larraín, Sialm (2018)", "title": "Pension Fund Flows, FX, CIP Deviations",  "year": 2018, "venue": "WP",                "weight": 1 },
+        { "id": "FF-044", "cite": "Inci, Ramirez, Saraoglu (2022)", "title": "Anatomy of Intraday Volatility at BCS",  "year": 2022, "venue": "JEF 46(1)",         "weight": 1 },
+        { "id": "FF-046", "cite": "Jara, Naudon (2024)",       "title": "The Chilean Financial System",                "year": 2024, "venue": "BIS Note",          "weight": 1 },
+        { "id": "FF-047", "cite": "Campos, Tapia, Gudaris (2021)", "title": "Prima de riesgo país: el caso de Chile",   "year": 2021, "venue": "FyPE 13(2)",        "weight": 1 },
+        { "id": "FF-048", "cite": "USDCLP Yahoo Finance",      "title": "Tipo de cambio nominal CLP/USD",              "year": 2026, "venue": "Yahoo Finance CLP=X","weight": 1 }
+      ]
+    }
+  ]
+}

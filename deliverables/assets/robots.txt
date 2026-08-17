@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Disallow crawler traps
+Disallow: /data/d3/
+Disallow: /data/processed/
+Disallow: /data/raw/
+Disallow: /data/scripts/
+Disallow: /data/math_png/
+Disallow: /notes/
+Disallow: /cycles/
+
+# Sitemap
+Sitemap: https://mortizcoilla.vercel.app/sitemap.xml

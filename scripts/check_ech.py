@@ -1,0 +1,16 @@
+"""Quick check on ECH.SN data quality."""
+import pandas as pd
+ipsa = pd.read_csv(r"C:\\Workspace\\Fama-French\working\data\raw\bcs\CFMITNIPSA_SN.csv", index_col=0, parse_dates=True)
+print("IT NOW IPSA first 3 rows:")
+print(ipsa.head(3))
+print()
+print("IT NOW IPSA last 3 rows:")
+print(ipsa.tail(3))
+print()
+print("Min:", float(ipsa["Close"].min()), "  Max:", float(ipsa["Close"].max()))
+print()
+usdclp = pd.read_csv(r"C:\\Workspace\\Fama-French\working\data\raw\bcs\CLP_X.csv", index_col=0, parse_dates=True)
+print("USDCLP first/last:")
+print(usdclp.head(3))
+print(usdclp.tail(3))
+print("USDCLP range:", float(usdclp["Close"].min()), "-", float(usdclp["Close"].max()))

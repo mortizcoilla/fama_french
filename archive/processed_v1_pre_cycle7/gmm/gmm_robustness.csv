@@ -1,0 +1,6 @@
+etf,n_obs,ols_HAC_alpha_pct_m,ols_HAC_t_alpha,gmm_2step_alpha_pct_m,gmm_se_alpha,gmm_t_alpha,gmm_J_stat,J_df
+NYSE-01 ECH (USD),197,-0.598,-1.573,-0.598,0.3802,-1.573,0.0,0
+BCS-12 ECH BCS (CLP),167,-0.3101,-0.63,-0.3101,0.4925,-0.63,0.0,0
+NYSE-02 ILF,197,-0.3823,-1.344,-0.3823,0.2845,-1.344,0.0,0
+BCS-01 IT NOW S&P IPSA,154,-0.0413,-0.146,-0.0413,0.2834,-0.146,0.0,0
+LSE-11 LTAM,197,-0.2732,-0.643,-0.2732,0.425,-0.643,0.0,0

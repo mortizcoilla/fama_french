@@ -1,0 +1,4 @@
+statistic,point_estimate,ci95_lo,ci95_hi,ci_excludes_zero,B,block
+H1_diff_beta_Mkt-RF (NYSE-BCS),0.756,0.582,0.874,True,500,12
+"H2_diff_alpha_FF5F (BCS-NYSE, %/año)",3.244,-2.088,7.635,False,500,12
+H3_mean_t_Mom_LATAM,-0.905,-2.125,0.547,False,500,12

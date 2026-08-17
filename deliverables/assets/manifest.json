@@ -1,0 +1,33 @@
+{
+  "name": "Fama-French en ETF con foco Chile",
+  "short_name": "FF Chile",
+  "description": "Working paper cuantitativo: CAPM, FF3F, Carhart 4F y FF5F sobre 19 ETF con foco Chile, 2010–2026.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EBEBED",
+  "theme_color": "#081630",
+  "lang": "es-CL",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

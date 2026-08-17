@@ -1,0 +1,9 @@
+hypothesis,test,n_bcs,n_nyse,mean_bcs,mean_nyse_lse,diff,t_stat,p_value,p_mw,decision_5pct,decision_10pct,mean_bcs_alpha_pct,mean_nyse_alpha_pct,ech_usd_alpha_pct,ech_clp_alpha_pct,mean_t_mom,median_t_mom,n_pos_t,n_neg_t,p_sign_test
+H1,diff_NYSE-LSE_BCS_in_beta(Mkt-RF),7,12,0.233,0.995,0.761,5.781,0.0008,0.0,True,True,,,,,,,,,
+H1,diff_NYSE-LSE_BCS_in_beta(SMB),7,12,0.207,-0.098,-0.305,-3.087,0.0113,0.0072,True,True,,,,,,,,,
+H1,diff_NYSE-LSE_BCS_in_beta(HML),7,12,0.103,0.472,0.369,1.952,0.0677,0.2991,False,True,,,,,,,,,
+H1,ECH-CLP_vs_ECH-USD_pair (FF3F Mkt-RF betas),1,1,0.613,0.962,0.35,,,,,,,,,,,,,,
+H2,FF5F_alpha_NYSE-LSE_vs_BCS (annualized),7,12,,,-5.783,-2.309,0.0512,0.0358,False,True,4.108,-1.675,,,,,,,
+H2,ECH-CLP_vs_ECH-USD_pair (FF5F alpha annualized),1,1,,,-3.454,,,,,,,,-7.176,-3.722,,,,,
+H3,t_Mom_in_Carhart4F_for_LATAM_ETF (one-sample t vs 0),9,0,,,,-3.468,0.0085,,True,True,,,,,-0.944,-1.094,2.0,7.0,0.1797
+H3,t_Mom_in_Carhart4F_for_ALL_ETF (one-sample t vs 0),0,19,,,,-1.661,0.114,,False,False,,,,,-0.67,-1.094,7.0,12.0,

@@ -1,0 +1,7 @@
+hypothesis,test,n_bcs,n_nyse,mean_bcs,mean_nyse_lse,diff,t_stat,p_value,p_mw,holm_reject_5pct,holm_threshold,decision_5pct,decision_10pct
+H1,diff_beta(Mkt-RF),7,12,0.238,0.995,0.756,5.745,0.0008,0.0,True,0.00833,True,True
+H1,diff_beta(SMB),7,12,0.199,-0.098,-0.297,-2.987,0.0135,0.0098,False,0.0125,True,True
+H1,diff_beta(HML),7,12,0.091,0.472,0.381,2.009,0.0607,0.2614,False,0.01667,False,True
+H2,diff_alpha_FF5F_annual,7,12,1.569,-1.675,-3.244,-1.316,0.2259,0.2614,False,0.05,False,False
+H3,t_Mom_LATAM_one_sample,9,0,-0.905,,,-3.336,0.0103,0.1797,False,0.01,True,True
+H3,t_Mom_ALL_one_sample,0,19,-0.623,,,-1.559,0.1364,,False,0.025,False,False

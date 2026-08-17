@@ -1,0 +1,175 @@
+{
+  "etfs": [
+    {
+      "etf": "BCS-03 IT NOW Chile Dividend",
+      "sharpe": 1.857,
+      "sortino": 2.143,
+      "alpha": 2.3,
+      "vol": 1.14,
+      "group": "BCS",
+      "color": "#3B878C"
+    },
+    {
+      "etf": "BCS-08 Singular Global Equities",
+      "sharpe": 0.96,
+      "sortino": 1.451,
+      "alpha": 10.8,
+      "vol": 15.03,
+      "group": "BCS",
+      "color": "#3B878C"
+    },
+    {
+      "etf": "BCS-04 Singular Chile Corp",
+      "sharpe": 0.86,
+      "sortino": 1.246,
+      "alpha": 3.51,
+      "vol": 3.95,
+      "group": "BCS",
+      "color": "#3B878C"
+    },
+    {
+      "etf": "BCS-10 Singular NASDAQ 100",
+      "sharpe": 0.736,
+      "sortino": 1.081,
+      "alpha": 14.02,
+      "vol": 21.13,
+      "group": "BCS",
+      "color": "#3B878C"
+    },
+    {
+      "etf": "NYSE-09 FRDM",
+      "sharpe": 0.728,
+      "sortino": 1.013,
+      "alpha": 2.82,
+      "vol": 22.97,
+      "group": "NYSE/LSE",
+      "color": "#081630"
+    },
+    {
+      "etf": "NYSE-10 EMXC",
+      "sharpe": 0.507,
+      "sortino": 0.729,
+      "alpha": -1.88,
+      "vol": 19.02,
+      "group": "NYSE/LSE",
+      "color": "#081630"
+    },
+    {
+      "etf": "NYSE-05 ARGT",
+      "sharpe": 0.378,
+      "sortino": 0.581,
+      "alpha": 2.99,
+      "vol": 31.55,
+      "group": "NYSE/LSE",
+      "color": "#081630"
+    },
+    {
+      "etf": "NYSE-08 IEMG",
+      "sharpe": 0.377,
+      "sortino": 0.589,
+      "alpha": -0.27,
+      "vol": 16.47,
+      "group": "NYSE/LSE",
+      "color": "#081630"
+    },
+    {
+      "etf": "LSE-12 EIMI",
+      "sharpe": 0.369,
+      "sortino": 0.596,
+      "alpha": -0.79,
+      "vol": 17.04,
+      "group": "NYSE/LSE",
+      "color": "#081630"
+    },
+    {
+      "etf": "NYSE-06 EEM",
+      "sharpe": 0.325,
+      "sortino": 0.505,
+      "alpha": -0.82,
+      "vol": 18.2,
+      "group": "NYSE/LSE",
+      "color": "#081630"
+    },
+    {
+      "etf": "NYSE-07 VWO",
+      "sharpe": 0.319,
+      "sortino": 0.476,
+      "alpha": 0.05,
+      "vol": 17.32,
+      "group": "NYSE/LSE",
+      "color": "#081630"
+    },
+    {
+      "etf": "BCS-01 IT NOW S&P IPSA",
+      "sharpe": 0.306,
+      "sortino": 0.52,
+      "alpha": -0.5,
+      "vol": 17.05,
+      "group": "BCS",
+      "color": "#3B878C"
+    },
+    {
+      "etf": "NYSE-04 EWW",
+      "sharpe": 0.287,
+      "sortino": 0.387,
+      "alpha": -2.78,
+      "vol": 22.22,
+      "group": "NYSE/LSE",
+      "color": "#081630"
+    },
+    {
+      "etf": "NYSE-02 ILF",
+      "sharpe": 0.177,
+      "sortino": 0.269,
+      "alpha": -4.59,
+      "vol": 25.74,
+      "group": "NYSE/LSE",
+      "color": "#081630"
+    },
+    {
+      "etf": "LSE-11 LTAM",
+      "sharpe": 0.134,
+      "sortino": 0.187,
+      "alpha": -3.28,
+      "vol": 34.69,
+      "group": "NYSE/LSE",
+      "color": "#081630"
+    },
+    {
+      "etf": "NYSE-03 EWZ",
+      "sharpe": 0.128,
+      "sortino": 0.206,
+      "alpha": -4.38,
+      "vol": 31.13,
+      "group": "NYSE/LSE",
+      "color": "#081630"
+    },
+    {
+      "etf": "NYSE-01 ECH (USD)",
+      "sharpe": 0.085,
+      "sortino": 0.139,
+      "alpha": -7.18,
+      "vol": 24.64,
+      "group": "NYSE/LSE",
+      "color": "#081630"
+    },
+    {
+      "etf": "BCS-12 ECH BCS (CLP)",
+      "sharpe": 0.066,
+      "sortino": 0.09,
+      "alpha": -3.72,
+      "vol": 25.64,
+      "group": "BCS",
+      "color": "#3B878C"
+    },
+    {
+      "etf": "BCS-11 Singular Global Corp",
+      "sharpe": 0.022,
+      "sortino": 0.049,
+      "alpha": 2.35,
+      "vol": 10.31,
+      "group": "BCS",
+      "color": "#3B878C"
+    }
+  ]
+}
